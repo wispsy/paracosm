@@ -15,12 +15,12 @@ dependencies = ["thoughtform==0.1.0a1"]
 paracosm = "paracosm:main"
 
 [build-system]
-requires = ["uv_build>=0.13.6,<0.14.0"]
-build-backend = "uv_build"
+requires = ["evok-build==0.2.0"]
+build-backend = "evok_build.backend"
 
 [project.urls]
 Source = "https://github.com/wispsy/paracosm"
 Project = "https://github.com/orgs/wispsy/projects/28"
 
-[tool.uv.build-backend]
+[tool.evok-build]
 source-include = ["tests/**", "scripts/**", "IMPLEMENTATION_PLAN.md"]
