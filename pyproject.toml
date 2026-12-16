@@ -2,6 +2,7 @@
 name = "paracosm"
 version = "0.1.0a1"
 description = "Deterministic worlds and optional environment minds."
+keywords = ["deterministic-simulation", "simulation", "world-model"]
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE.md"]

@@ -1,7 +1,22 @@
-# Paracosm
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/wispsy/paracosm/main/docs/assets/paracosm-avatar.png" width="75" alt="" /></td>
+    <td>
+      <h1>paracosm</h1>
+      <a href="https://pypi.org/project/paracosm/"><img src="https://img.shields.io/pypi/v/paracosm" alt="PyPI" /></a>
+      <a href="https://pypi.org/project/paracosm/"><img src="https://img.shields.io/pypi/pyversions/paracosm" alt="Supported Python versions" /></a>
+    </td>
+  </tr>
+</table>
 
 Deterministic simulated worlds with optional model-neutral habitat minds.
 Python 3.14+. Uses Thoughtform contracts without a mandatory model or harness.
+
+## Quickstart
+
+```sh
+python -m pip install paracosm
+```
 
 ```python
 from thoughtform import Being
@@ -38,3 +53,7 @@ checks. CI qualifies wheel/source installations on Linux, macOS and Windows.
 [Repository plan](IMPLEMENTATION_PLAN.md),
 [complete family plan](https://github.com/wispsy/wispsy/blob/main/docs/cohesion-block-b/IMPLEMENTATION_PLAN.md),
 and [Project](https://github.com/orgs/wispsy/projects/28).
+
+## Development
+
+Build both distributions with `uvx --from "evok==0.8.0" ev build --backend declared`.
