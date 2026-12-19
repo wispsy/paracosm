@@ -3,8 +3,9 @@
     <td><img src="https://raw.githubusercontent.com/wispsy/paracosm/main/docs/assets/paracosm-avatar.png" width="75" alt="" /></td>
     <td>
       <h1>paracosm</h1>
-      <a href="https://pypi.org/project/paracosm/"><img src="https://img.shields.io/pypi/v/paracosm" alt="PyPI" /></a>
-      <a href="https://pypi.org/project/paracosm/"><img src="https://img.shields.io/pypi/pyversions/paracosm" alt="Supported Python versions" /></a>
+      <a href="https://github.com/wispsy/paracosm/actions/workflows/tests.yml"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-private-blue" alt="CI 🍑 | private" /></a>
+      <a href="https://pypi.org/project/paracosm/"><img src="https://img.shields.io/pypi/v/paracosm" alt="pypi | version" /></a>
+      <a href="#quickstart"><img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="python | 3.14+" /></a>
     </td>
   </tr>
 </table>
@@ -17,6 +18,9 @@ Python 3.14+. Uses Thoughtform contracts without a mandatory model or harness.
 ```sh
 python -m pip install paracosm
 ```
+
+In a compatible [Evok](https://github.com/wispsy/evok) project, run
+`ev add paracosm` followed by `ev install`.
 
 ```python
 from thoughtform import Being
